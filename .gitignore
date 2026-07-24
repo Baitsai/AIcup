@@ -1,0 +1,33 @@
+# macOS
+.DS_Store
+Icon?
+
+# Model and training files
+*.pt
+*.pth
+*.ckpt
+*.weights
+model_weights/
+checkpoints/
+
+# Archives and datasets
+*.zip
+*.tar
+*.tar.gz
+data/
+dataset/
+datasets/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# Notebook checkpoints
+.ipynb_checkpoints/
+
+# Build/output
+build/
+outputs/
+runs/
